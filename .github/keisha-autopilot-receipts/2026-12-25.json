@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-25",
+  "posts": {
+    "tiktok": {
+      "id": "6b2e1e471444d0e1aa33548d",
+      "status": "scheduled",
+      "due_at": "2026-12-25T12:00:00.000Z"
+    },
+    "facebook": {
+      "id": "6b2e1e4720526577bb3fe0c6",
+      "status": "scheduled",
+      "due_at": "2026-12-25T12:00:00.000Z"
+    },
+    "youtube": {
+      "id": "6b2e1e472b0a871074b9314e",
+      "status": "scheduled",
+      "due_at": "2026-12-25T12:00:00.000Z"
+    }
+  },
+  "due_at_utc": "2026-12-25T12:00:00+00:00",
+  "created_at_utc": "2026-12-25T07:42:00.733298+00:00",
+  "status": "scheduled",
+  "published": false
+}
